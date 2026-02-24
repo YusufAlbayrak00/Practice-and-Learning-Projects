@@ -1,0 +1,17 @@
+╔════════════════════════════════╗
+║          RESTORAN FISI         ║
+╠════════════════════════════════╣
+║ Tarih: 24.02.2026 23:27        ║
+║ Masa : 1                       ║
+╟────────────────────────────────╢
+║ Adana Kebap           250 TL   ║
+║ Adana Kebap           250 TL   ║
+║ Lahmacun               80 TL   ║
+║ Lahmacun               80 TL   ║
+║ Lahmacun               80 TL   ║
+║ Lahmacun               80 TL   ║
+║ Lahmacun               80 TL   ║
+╟────────────────────────────────╢
+║ TOPLAM               :  900 TL ║
+╚════════════════════════════════╝
+         Tesekkur ederiz!         
